@@ -29,13 +29,9 @@ TaskNest is a responsive web application that combines task management and weath
 - Local Storage
 - Open-Meteo API
 ## Project Structure
-Final Task/
-│
-├── index.html
-├── pages/
-├── css/
-├── js/
-└── Resources/
+Final Task/ ->index.html/ ->pages/ ->css/ ->js/ _>Resources/
 
+## Live Demo
+https://frontendproject-65dp.netlify.app/
 ## Author
 Developed by [Ruhama Laike]
